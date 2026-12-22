@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b14">
+<title>MY PREMIUM SUBSCRIPTION</title>
+<style>
+:root{--bg:#080b14;--panel:#101827;--panel2:#142139;--blue:#3987ff;--purple:#8757ff;--text:#f5f7ff;--muted:#9ba8bd;--line:rgba(255,255,255,.1);--green:#39d6a1;--red:#ff657c;--yellow:#ffc766}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#17254a 0,transparent 30%),var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif}button,input,select,textarea{font:inherit}button,a{cursor:pointer}a{color:inherit;text-decoration:none}.hidden{display:none!important}.muted{color:var(--muted)}.small{font-size:12px}.container{width:min(1180px,92%);margin:auto}.topbar{position:sticky;top:0;z-index:20;background:rgba(8,11,20,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:.4px;font-size:18px}.brand b{color:#63a4ff}.navlinks{display:flex;align-items:center;gap:22px;color:#cbd5e5;font-size:13px}.navlinks a:hover{color:#70adff}.nav-actions{display:flex;gap:9px;align-items:center}.menu-btn{display:none}.btn{border:0;border-radius:10px;padding:12px 17px;color:white;font-weight:800;background:linear-gradient(110deg,var(--blue),var(--purple));box-shadow:0 8px 24px #3b69d633;transition:.2s;display:inline-flex;align-items:center;justify-content:center;gap:7px}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}.btn.secondary{background:#1a2942;border:1px solid var(--line);box-shadow:none}.btn.danger{background:#70263a;box-shadow:none}.btn.success{background:#12634f;box-shadow:none}.btn.smallbtn{padding:8px 11px;font-size:12px}.hero{padding:100px 0 85px;text-align:center;overflow:hidden}.eyebrow{display:inline-block;border:1px solid #477bd866;background:#15284b88;color:#8fc1ff;padding:8px 13px;border-radius:30px;font-size:11px;letter-spacing:1.5px;font-weight:800}.hero h1{font-size:clamp(36px,6vw,68px);line-height:1.05;max-width:900px;margin:22px auto;background:linear-gradient(100deg,#fff 15%,#8ec3ff 55%,#b69bff);-webkit-background-clip:text;color:transparent}.hero p{max-width:680px;margin:0 auto 28px;color:#aebbd0;line-height:1.8}.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.hero-glow{width:420px;height:170px;background:#4b70ff33;filter:blur(90px);position:absolute;left:calc(50% - 210px);pointer-events:none}.section{padding:60px 0}.section-head{text-align:center;margin-bottom:30px}.section-head h2{font-size:30px;margin:0 0 10px}.section-head p{color:var(--muted);margin:0}.category-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:12px}.category{background:linear-gradient(145deg,#17243a,#101827);border:1px solid var(--line);border-radius:14px;padding:17px 8px;text-align:center;color:#dce7fa;transition:.2s}.category:hover,.category.active{border-color:#579cff;transform:translateY(-3px);background:#192c4a}.category .ico{font-size:25px;display:block;margin-bottom:9px}.category span:last-child{font-size:12px}.toolbar{display:flex;gap:10px;justify-content:space-between;align-items:center;margin-bottom:20px;flex-wrap:wrap}.toolbar input,.toolbar select{max-width:260px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.card,.panel{background:linear-gradient(145deg,rgba(21,33,54,.96),rgba(13,21,36,.96));border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:0 15px 35px #0002}.product-img{height:155px;background:linear-gradient(135deg,#182f56,#30205a);display:flex;align-items:center;justify-content:center;font-size:55px;overflow:hidden}.product-img img{width:100%;height:100%;object-fit:cover}.card-body{padding:18px}.tag{display:inline-block;font-size:10px;color:#a8caff;background:#25416a66;border:1px solid #528bd644;padding:5px 8px;border-radius:20px}.card h3{margin:11px 0 7px;font-size:17px}.card p{font-size:12px;line-height:1.6;color:var(--muted);min-height:38px}.card select{margin:8px 0}.price{font-size:22px;font-weight:900;color:#79b6ff;margin:8px 0 13px}.card-actions{display:flex;gap:8px}.card-actions button{flex:1}.form-control,input,select,textarea{width:100%;background:#091321;border:1px solid #2b3d58;color:#f5f7ff;border-radius:9px;padding:12px;outline:none}.form-control:focus,input:focus,select:focus,textarea:focus{border-color:#5b9eff;box-shadow:0 0 0 3px #3987ff1c}label{display:block;font-size:12px;color:#c4d0e2;margin:12px 0 6px}.panel{padding:22px}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}.cart-row{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}.qty{display:flex;align-items:center;gap:8px}.qty button{width:27px;height:27px;border-radius:7px;border:1px solid var(--line);background:#1a2a43;color:white}.total-line{display:flex;justify-content:space-between;padding:8px 0;color:#cbd5e5}.total-line.grand{font-size:20px;font-weight:900;color:white;border-top:1px solid var(--line);margin-top:8px;padding-top:15px}.notice{border:1px solid #3d6b9b;background:#142a45;padding:13px;border-radius:10px;color:#c7e0ff;font-size:12px;line-height:1.6}.payment-choice{display:grid;grid-template-columns:1fr 1fr;gap:12px}.choice{border:1px solid var(--line);border-radius:12px;padding:15px;background:#0d1829;cursor:pointer}.choice.active{border-color:#579cff;background:#15294a}.qr-preview{max-width:220px;max-height:220px;object-fit:contain;background:white;padding:8px;border-radius:10px;display:block;margin:15px auto;cursor:zoom-in}.receipt-preview{max-width:100%;max-height:180px;display:block;margin-top:10px;border-radius:8px}.status{display:inline-block;padding:6px 9px;border-radius:30px;background:#3b2d13;color:var(--yellow);font-size:10px;font-weight:900}.status.approved,.status.completed{background:#123e35;color:#7ce8c4}.status.rejected{background:#4b1d2b;color:#ff9dad}.status.processing{background:#1d3156;color:#9fc5ff}.order-card{padding:15px;border:1px solid var(--line);border-radius:12px;margin:10px 0;background:#0d1727}.footer{border-top:1px solid var(--line);background:#0b1220;padding:38px 0;color:var(--muted);font-size:12px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}.footer h3,.footer h4{color:white}.footer a{display:block;margin:9px 0}.admin-wrap{padding:38px 0}.admin-layout{display:grid;grid-template-columns:220px 1fr;gap:18px}.admin-side{padding:15px}.admin-side button{width:100%;text-align:left;margin:4px 0}.admin-main{min-width:0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}.stat{padding:18px;border:1px solid var(--line);background:#111d30;border-radius:13px}.stat strong{display:block;font-size:25px;margin-top:7px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px;min-width:650px}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);vertical-align:top}th{color:#a9c6f2}td{color:#d9e2f0}.modal{position:fixed;inset:0;background:#02050bd9;z-index:50;display:flex;align-items:center;justify-content:center;padding:18px}.modal-box{width:min(600px,100%);max-height:90vh;overflow:auto;background:#111d30;border:1px solid var(--line);border-radius:18px;padding:23px}.modal-head{display:flex;justify-content:space-between;align-items:center}.toast{position:fixed;right:20px;bottom:20px;background:#172a43;border:1px solid #4b80bb;padding:13px 18px;border-radius:10px;z-index:80;box-shadow:0 10px 30px #0008}.empty{text-align:center;color:var(--muted);padding:30px}.admin-link{font-size:12px;color:#8ba9d1}
+@media(max-width:950px){.category-grid{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.nav{flex-wrap:wrap;padding:15px 0}.menu-btn{display:inline-flex}.navlinks{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:15px;padding:12px 0}.navlinks.open{display:flex}.nav-actions{margin-left:auto}.nav-actions .btn{padding:9px 11px}.hero{padding:70px 0}.category-grid{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr 1fr;gap:10px}.product-img{height:115px}.card-body{padding:12px}.card-actions{flex-direction:column}.two-col{grid-template-columns:1fr}.admin-layout{grid-template-columns:1fr}.admin-side{display:grid;grid-template-columns:repeat(2,1fr);gap:5px}.footer-grid{grid-template-columns:1fr}.cart-row{grid-template-columns:1fr auto}.cart-row .qty{grid-column:1/-1}.stats{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}.hero h1{font-size:35px}.payment-choice{grid-template-columns:1fr}}
+
+/* ===== PREMIUM VISUAL UPGRADE ===== */
+:root{
+ --blue:#4d9aff;--purple:#a16bff;--panel:#101a2c;--line:rgba(150,185,255,.16);
+}
+body{
+ background:
+  radial-gradient(ellipse at 12% 8%,rgba(54,119,255,.16),transparent 32%),
+  radial-gradient(ellipse at 88% 18%,rgba(135,75,255,.15),transparent 30%),
+  radial-gradient(ellipse at 50% 75%,rgba(32,93,180,.08),transparent 35%),#070a13;
+}
+.topbar{background:rgba(7,10,19,.78);border-bottom:1px solid rgba(130,170,255,.18);box-shadow:0 8px 35px #0003}
+.brand{font-size:19px;letter-spacing:.7px;text-shadow:0 0 22px #4b91ff55}
+.brand b{background:linear-gradient(90deg,#62c6ff,#9c7bff);-webkit-background-clip:text;color:transparent}
+.navlinks a{position:relative;transition:.25s}
+.navlinks a:after{content:"";position:absolute;left:0;bottom:-8px;width:0;height:2px;background:linear-gradient(90deg,#50b7ff,#a16bff);transition:.25s}
+.navlinks a:hover:after{width:100%}
+.btn{background:linear-gradient(110deg,#287cf5,#8053ef 65%,#a45bfa);box-shadow:0 9px 28px rgba(67,105,255,.25),inset 0 1px 0 #ffffff35;border:1px solid #ffffff18}
+.btn.secondary{background:linear-gradient(145deg,#1a2b46,#111d31);border:1px solid rgba(145,183,255,.22)}
+.hero{position:relative;isolation:isolate;padding:116px 0 105px}
+.hero:before,.hero:after{content:"";position:absolute;z-index:-1;border-radius:50%;pointer-events:none}
+.hero:before{width:310px;height:310px;left:-120px;top:20px;border:1px solid #6aaaff22;box-shadow:0 0 90px #3b82f633,inset 0 0 70px #4f8fff13}
+.hero:after{width:220px;height:220px;right:-70px;bottom:10px;border:1px solid #a16bff30;box-shadow:0 0 90px #995cff33}
+.hero h1{letter-spacing:-2.4px;text-shadow:0 10px 50px #4b83ff20}
+.hero p{font-size:16px;max-width:700px}
+.eyebrow{background:linear-gradient(90deg,#142c50aa,#302052aa);border-color:#76aaff55;box-shadow:0 0 30px #438dff18;letter-spacing:2px}
+.section{position:relative}
+.section-head h2{letter-spacing:-.8px}
+.section-head h2:after{content:"";display:block;width:52px;height:3px;border-radius:5px;margin:13px auto 0;background:linear-gradient(90deg,#42b8ff,#a16bff)}
+.category{position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(26,43,69,.92),rgba(13,22,38,.95));box-shadow:0 8px 24px #0002}
+.category:before{content:"";position:absolute;inset:0;background:linear-gradient(130deg,#ffffff0b,transparent 48%);pointer-events:none}
+.category .ico{font-size:29px;filter:drop-shadow(0 5px 10px #579cff55)}
+.card{position:relative;background:linear-gradient(155deg,rgba(25,40,64,.97),rgba(11,19,33,.98));border:1px solid rgba(134,174,255,.17);box-shadow:0 16px 38px #0003;transition:transform .3s,border-color .3s,box-shadow .3s}
+.card:hover{transform:translateY(-8px);border-color:#66aaff88;box-shadow:0 24px 48px #0006,0 0 28px #438dff16}
+.product-img{position:relative;background:radial-gradient(circle at 50% 40%,#345c9c,#1b2b4a 55%,#151d36);font-size:61px}
+.product-img:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,#ffffff16,transparent 45%,#9e72ff12);pointer-events:none}
+.product-img img{position:relative;z-index:1}
+.card h3{font-size:18px;letter-spacing:-.3px}
+.card p{min-height:43px}
+.tag{background:#244a7a55;color:#9bc9ff;border-color:#6eabff38;letter-spacing:.4px}
+.price{background:linear-gradient(90deg,#7ccaff,#a78bfa);-webkit-background-clip:text;color:transparent;font-size:24px}
+.card select{background:#0b1628;border-color:#314a70}
+.panel{background:linear-gradient(145deg,rgba(21,34,55,.96),rgba(11,18,31,.97));border-color:rgba(139,177,255,.17);box-shadow:0 18px 45px #0003}
+input,select,textarea{transition:border-color .2s,box-shadow .2s}
+input::placeholder,textarea::placeholder{color:#6f809a}
+.payment-choice .choice{transition:.2s}
+.payment-choice .choice:hover{transform:translateY(-2px);border-color:#5c9fff}
+.payment-choice .choice.active{box-shadow:0 0 0 1px #579cff44,0 10px 28px #397cff18}
+.notice{background:linear-gradient(120deg,#142b49,#1d2142);border-color:#5289d566}
+.status{letter-spacing:.3px}
+.footer{background:linear-gradient(180deg,#0b1220,#080c15);border-top-color:#ffffff18}
+.footer a{transition:.2s}
+.footer a:hover{color:#80baff;transform:translateX(3px)}
+.admin-side .btn{justify-content:flex-start}
+.stat{background:linear-gradient(145deg,#192b47,#101a2c);border-color:#7baaff22}
+.stat strong{background:linear-gradient(90deg,#83caff,#b194ff);-webkit-background-clip:text;color:transparent}
+.modal-box{box-shadow:0 25px 80px #000b;border-color:#6c9fff33}
+.toast{background:linear-gradient(120deg,#17345a,#282047);border-color:#6ca9ff66}
+@keyframes floatGlow{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+.hero .eyebrow{animation:floatGlow 5s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+@media(max-width:700px){
+ .hero{padding:82px 0 75px}
+ .hero h1{letter-spacing:-1.4px}
+ .section{padding:48px 0}
+ .navlinks{background:#0c1525;border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:8px}
+}
+
+
+/* ===== FULL-PAGE MOTION BACKGROUND ===== */
+body{position:relative;isolation:isolate;min-height:100vh;background:#050914;}
+.ambient-scene{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:linear-gradient(125deg,#050914,#091329 42%,#100b25 75%,#061426);}
+.ambient-scene:before{content:"";position:absolute;inset:-45%;background:conic-gradient(from 0deg at 50% 50%,transparent 0deg,rgba(36,124,255,.13) 55deg,transparent 115deg,rgba(155,77,255,.14) 190deg,transparent 255deg,rgba(25,207,220,.09) 315deg,transparent 360deg);filter:blur(55px);animation:auroraSpin 38s linear infinite;}
+.ambient-scene:after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(122,164,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(122,164,255,.035) 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(to bottom,black,transparent 90%);opacity:.45;}
+.ambient-orb{position:absolute;display:block;border-radius:50%;filter:blur(75px);opacity:.28;will-change:transform;}
+.orb-one{width:390px;height:390px;left:-130px;top:8%;background:#176dff;animation:orbDriftOne 19s ease-in-out infinite alternate;}
+.orb-two{width:460px;height:460px;right:-170px;top:30%;background:#873dff;animation:orbDriftTwo 23s ease-in-out infinite alternate;}
+.orb-three{width:300px;height:300px;left:35%;bottom:-180px;background:#00b9c9;opacity:.19;animation:orbDriftThree 17s ease-in-out infinite alternate;}
+.ambient-stars{position:absolute;inset:0;opacity:.38;background-image:radial-gradient(2px 2px at 12% 22%,#b9d9ff 45%,transparent 60%),radial-gradient(1px 1px at 32% 68%,#fff 45%,transparent 60%),radial-gradient(2px 2px at 76% 18%,#a9caff 45%,transparent 60%),radial-gradient(1px 1px at 88% 74%,#fff 45%,transparent 60%),radial-gradient(1px 1px at 58% 42%,#bcaaff 45%,transparent 60%);background-size:430px 370px;animation:starDrift 70s linear infinite;}
+.topbar{background:rgba(5,9,20,.72)!important;backdrop-filter:blur(22px);}
+.footer{background:rgba(5,10,21,.78)!important;backdrop-filter:blur(14px);}
+.card,.panel,.category,.stat,.modal-box{backdrop-filter:blur(12px);}
+@keyframes auroraSpin{to{transform:rotate(360deg)}}
+@keyframes orbDriftOne{0%{transform:translate(0,0) scale(1)}100%{transform:translate(170px,100px) scale(1.22)}}
+@keyframes orbDriftTwo{0%{transform:translate(0,0) scale(1)}100%{transform:translate(-180px,-120px) scale(1.18)}}
+@keyframes orbDriftThree{0%{transform:translate(-70px,0)}100%{transform:translate(100px,-90px)}}
+@keyframes starDrift{from{transform:translateY(0)}to{transform:translateY(-180px)}}
+@media(prefers-reduced-motion:reduce){.ambient-scene:before,.ambient-orb,.ambient-stars{animation:none!important}}
+
+</style>
+</head>
+<body>
+<div class="ambient-scene" aria-hidden="true">
+  <span class="ambient-orb orb-one"></span>
+  <span class="ambient-orb orb-two"></span>
+  <span class="ambient-orb orb-three"></span>
+  <div class="ambient-stars"></div>
+</div>
+<header class="topbar">
+ <div class="container nav">
+  <a class="brand" href="#home">MY <b>PREMIUM</b> SUBSCRIPTION</a>
+  <button class="btn secondary menu-btn" onclick="toggleMenu()">☰</button>
+  <nav class="navlinks" id="navlinks">
+   <a href="#home" onclick="closeMenu()">Home</a><a href="#subscriptions" onclick="closeMenu()">Subscriptions</a><a href="#categories" onclick="closeMenu()">Categories</a><a href="#orders" onclick="closeMenu()">My Orders</a><a href="#contact" onclick="closeMenu()">Contact</a>
+  </nav>
+  <div class="nav-actions"><button class="btn secondary smallbtn" onclick="openLogin()">Login</button><button class="btn smallbtn" onclick="scrollToId('cart')">Cart <span id="cartCount">0</span></button></div>
+ </div>
+</header>
+
+<main id="storefront">
+<section class="hero" id="home"><div class="container"><span class="eyebrow">YOUR PREMIUM WORLD, ONE DESTINATION.</span><h1>PREMIUM SUBSCRIPTIONS.<br>UNLIMITED POSSIBILITIES.</h1><p>Discover premium digital subscriptions at competitive prices. Simple ordering, convenient payment and reliable customer support.</p><div class="hero-actions"><a class="btn" href="#subscriptions">Explore Subscriptions</a><a class="btn secondary" href="#subscriptions">Shop Now</a></div></div><div class="hero-glow"></div></section>
+
+<section class="section" id="categories"><div class="container"><div class="section-head"><h2>Explore Categories</h2><p>Find the digital tools and services that fit your needs.</p></div><div class="category-grid" id="categoryGrid"></div></div></section>
+
+<section class="section" id="subscriptions"><div class="container"><div class="section-head"><h2>Popular Subscriptions</h2><p>Choose a plan and duration that works for you.</p></div><div class="toolbar"><input id="searchInput" placeholder="Search subscriptions..." oninput="renderProducts()"><select id="sortSelect" onchange="renderProducts()" style="max-width:190px"><option value="featured">Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option></select></div><div class="grid" id="productGrid"></div></div></section>
+
+<section class="section" id="cart"><div class="container"><div class="section-head"><h2>Your Shopping Cart</h2><p>Review your selected subscriptions before checkout.</p></div><div class="panel"><div id="cartItems"></div><div style="max-width:380px;margin-left:auto"><div class="total-line"><span>Subtotal</span><b id="subtotal">RM 0.00</b></div><div class="total-line"><span>Service fee</span><b>RM 0.00</b></div><div class="total-line grand"><span>Total</span><b id="cartTotal">RM 0.00</b></div><button class="btn" style="width:100%;margin-top:15px" onclick="goCheckout()">Proceed to Checkout →</button></div></div></div></section>
+
+<section class="section" id="checkout"><div class="container"><div class="section-head"><h2>Checkout</h2><p>Enter your contact information to place your order.</p></div><div class="two-col"><div class="panel"><h3>Customer Information</h3><form id="checkoutForm" onsubmit="createOrder(event)"><label>Full name</label><input id="custName" required maxlength="100" placeholder="Your full name"><label>Email address</label><input id="custEmail" type="email" required placeholder="name@example.com"><label>Phone number</label><input id="custPhone" type="tel" required placeholder="+60..."><label>Order notes (optional)</label><textarea id="custNotes" rows="3" placeholder="Any additional information"></textarea><button class="btn" style="width:100%;margin-top:15px">Continue to Payment →</button></form></div><div class="panel"><h3>Order Summary</h3><div id="checkoutSummary" class="muted">Your cart is empty.</div><div class="notice" style="margin-top:18px">Orders are securely saved to your account in our cloud database.</div></div></div></div></section>
+
+<section class="section" id="payment"><div class="container"><div class="section-head"><h2>Payment</h2><p>Choose a payment method and attach your payment receipt.</p></div><div class="two-col"><div class="panel"><h3>Payment Method</h3><div class="payment-choice"><div class="choice active" id="qrChoice" onclick="setPayment('QR')">▦ <b>DuitNow QR</b><p class="small muted">Scan to pay</p></div><div class="choice" id="bankChoice" onclick="setPayment('Bank')">🏦 <b>Bank Transfer</b><p class="small muted">Transfer manually</p></div></div><div id="qrPanel"><p class="muted small">Scan the merchant QR code using your banking app.</p><img id="customerQR" class="qr-preview hidden" alt="Merchant DuitNow QR" onclick="enlargeQR()"><p id="noQR" class="empty">Merchant QR has not been uploaded yet.</p></div><div id="bankPanel" class="hidden"><p><span class="muted">Bank name</span><br><b id="payBank">Not configured</b></p><p><span class="muted">Account holder</span><br><b id="payHolder">Not configured</b></p><p><span class="muted">Account number</span><br><b id="payAccount">Not configured</b></p><button class="btn secondary smallbtn" onclick="copyAccount()">Copy account number</button></div><div class="notice" style="margin-top:15px">Amount to pay: <strong id="paymentAmount">RM 0.00</strong><br>Only pay to the merchant details shown above. Verify the details before transferring.</div></div><div class="panel"><h3>Submit Payment Receipt</h3><p class="muted small">Upload JPG, PNG or PDF. Maximum 5MB. Receipt upload does not automatically verify your payment.</p><label>Receipt file</label><input type="file" id="receiptFile" accept=".jpg,.jpeg,.png,.pdf,image/jpeg,image/png,application/pdf" onchange="previewReceipt(event)"><div id="receiptPreview" class="small muted"></div><button class="btn" style="width:100%;margin-top:20px" onclick="submitReceipt()">Submit Payment Receipt</button><div id="paymentMessage"></div></div></div></div></section>
+
+<section class="section" id="orders"><div class="container"><div class="section-head"><h2>Customer Order Tracking</h2><p>Enter your order ID and email address to check the latest status.</p></div><div class="panel" style="max-width:650px;margin:auto"><div class="two-col"><div><label>Order ID</label><input id="trackId" placeholder="e.g. MPS123456"></div><div><label>Email address</label><input id="trackEmail" type="email" placeholder="Your checkout email"></div></div><button class="btn" onclick="trackOrder()">Track Order</button><div id="trackingResult"></div></div></div></section>
+</main>
+
+<section class="section hidden" id="adminArea"><div class="container admin-wrap"><div class="section-head"><h2>Administrator Dashboard</h2><p>Manage products, customer orders, receipts and payment settings.</p><button class="btn secondary smallbtn" onclick="showStore()">← Back to Store</button></div><div class="admin-layout"><aside class="panel admin-side"><button class="btn secondary" onclick="adminTab('overview')">Dashboard</button><button class="btn secondary" onclick="adminTab('products')">Products</button><button class="btn secondary" onclick="adminTab('orders')">Orders & Payments</button><button class="btn secondary" onclick="adminTab('settings')">Payment Settings</button><button class="btn secondary" onclick="adminTab('customers')">Customers</button><button class="btn danger" onclick="adminLogout()">Logout</button></aside><div class="admin-main" id="adminContent"></div></div></div></section>
+
+<footer class="footer" id="contact"><div class="container footer-grid"><div><h3>MY PREMIUM SUBSCRIPTION</h3><p>Your Premium World, One Destination.</p><p>Discover digital subscriptions with simple ordering and convenient payment.</p></div><div><h4>Quick Links</h4><a href="#subscriptions">Subscriptions</a><a href="#orders">Track My Order</a><a href="#contact">Contact Us</a></div><div><h4>Information</h4><a href="#" onclick="showPolicy('Terms and Conditions')">Terms and Conditions</a><a href="#" onclick="showPolicy('Privacy Policy')">Privacy Policy</a><a href="#" onclick="showPolicy('Refund Policy')">Refund Policy</a><a href="#" id="whatsappLink">WhatsApp Support</a><a class="admin-link" href="#" onclick="openLogin()">Administrator Login</a></div></div><div class="container" style="margin-top:25px;border-top:1px solid var(--line);padding-top:18px">© <span id="year"></span> MY PREMIUM SUBSCRIPTION. All rights reserved.</div></footer>
+
+<div class="modal hidden" id="loginModal"><div class="modal-box"><div class="modal-head"><h3>Account Login</h3><button class="btn secondary smallbtn" onclick="closeModal('loginModal')">✕</button></div><p class="muted small">Sign in to your customer account or administrator account.</p><label>Email address</label><input id="adminUser" type="email" autocomplete="username" placeholder="you@example.com"><label>Password</label><input id="adminPass" type="password" autocomplete="current-password" placeholder="Enter password"><button class="btn" style="width:100%;margin-top:15px" onclick="adminLogin()">Sign In</button><button class="btn secondary" style="width:100%;margin-top:10px" onclick="registerCustomer()">Create Customer Account</button><p class="small muted">Administrator access is granted by the secure role stored in Supabase, not by a browser-side password.</p></div></div>
+<div class="modal hidden" id="qrModal" onclick="closeModal('qrModal')"><div class="modal-box" style="text-align:center"><img id="largeQR" style="max-width:100%;max-height:75vh;background:white;padding:10px;border-radius:10px" alt="Enlarged QR"></div></div>
+<div class="modal hidden" id="policyModal"><div class="modal-box"><div class="modal-head"><h3 id="policyTitle"></h3><button class="btn secondary smallbtn" onclick="closeModal('policyModal')">✕</button></div><p class="muted">Please publish your final business terms, privacy practices, refund conditions and support contact details before accepting real customer orders. This prototype contains placeholder policy text and is not legal advice.</p></div></div>
+<div id="toast" class="toast hidden"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const CATEGORIES=[["All","🌐"],["AI Tools","🤖"],["Entertainment","🎬"],["Music","🎵"],["Productivity","💻"],["Education","🎓"],["Cloud Storage","☁️"],["Software","🧩"],["Other Subscriptions","✨"]];
+const DEFAULT_PRODUCTS=[
+{id:1,name:"AI Assistant Plus",category:"AI Tools",description:"Advanced AI tools for writing, learning and everyday productivity.",icon:"🤖",durations:[{label:"1 Month",price:29.90},{label:"3 Months",price:79.90},{label:"12 Months",price:289.90}]},
+{id:2,name:"Entertainment Premium",category:"Entertainment",description:"Enjoy premium entertainment access on your devices.",icon:"🎬",durations:[{label:"1 Month",price:19.90},{label:"3 Months",price:54.90},{label:"12 Months",price:199.90}]},
+{id:3,name:"Music Premium",category:"Music",description:"A premium music experience for your daily listening.",icon:"🎵",durations:[{label:"1 Month",price:12.90},{label:"3 Months",price:34.90},{label:"12 Months",price:129.90}]},
+{id:4,name:"Productivity Suite",category:"Productivity",description:"Tools to organise tasks, projects and your workflow.",icon:"💻",durations:[{label:"1 Month",price:24.90},{label:"3 Months",price:69.90},{label:"12 Months",price:249.90}]},
+{id:5,name:"Learning Plus",category:"Education",description:"Digital learning resources for curious minds.",icon:"🎓",durations:[{label:"1 Month",price:15.90},{label:"3 Months",price:42.90},{label:"12 Months",price:159.90}]},
+{id:6,name:"Cloud Space",category:"Cloud Storage",description:"Extra cloud storage for your files and projects.",icon:"☁️",durations:[{label:"1 Month",price:9.90},{label:"3 Months",price:26.90},{label:"12 Months",price:99.90}]},
+{id:7,name:"Creative Software",category:"Software",description:"Creative software subscription for digital projects.",icon:"🧩",durations:[{label:"1 Month",price:34.90},{label:"3 Months",price:94.90},{label:"12 Months",price:349.90}]},
+{id:8,name:"Digital Bundle",category:"Other Subscriptions",description:"A convenient bundle of selected digital services.",icon:"✨",durations:[{label:"1 Month",price:39.90},{label:"3 Months",price:109.90},{label:"12 Months",price:399.90}]}
+];
+const KEY={products:"mps_products_v1",cart:"mps_cart_v1",orders:"mps_orders_v1",settings:"mps_settings_v1"};
+let products=load(KEY.products,DEFAULT_PRODUCTS),cart=load(KEY.cart,[]),orders=load(KEY.orders,[]),settings=load(KEY.settings,{bank:"",holder:"",account:"",qr:"",whatsapp:""});
+let activeCategory="All",paymentMethod="QR",currentOrderId=null,adminAuthed=false;
+function load(k,fallback){try{const v=localStorage.getItem(k);return v?JSON.parse(v):structuredClone(fallback)}catch(e){return fallback}}
+function save(){localStorage.setItem(KEY.products,JSON.stringify(products));localStorage.setItem(KEY.cart,JSON.stringify(cart));localStorage.setItem(KEY.orders,JSON.stringify(orders));localStorage.setItem(KEY.settings,JSON.stringify(settings))}
+function money(n){return "RM "+Number(n||0).toFixed(2)}
+function total(){return cart.reduce((s,x)=>s+x.price*x.qty,0)}
+function scrollToId(id){document.getElementById(id).scrollIntoView({behavior:"smooth"})}
+function toggleMenu(){document.getElementById("navlinks").classList.toggle("open")}function closeMenu(){document.getElementById("navlinks").classList.remove("open")}
+function toast(t){const el=document.getElementById("toast");el.textContent=t;el.classList.remove("hidden");setTimeout(()=>el.classList.add("hidden"),2800)}
+function renderCategories(){document.getElementById("categoryGrid").innerHTML=CATEGORIES.map(([c,ic])=>`<button class="category ${activeCategory===c?"active":""}" onclick="setCategory('${c}')"><span class="ico">${ic}</span><span>${c}</span></button>`).join("")}
+function setCategory(c){activeCategory=c;renderCategories();renderProducts();scrollToId("subscriptions")}
+function productImage(p){return p.image?`<img src="${p.image}" alt="">`:p.icon||"✨"}
+function renderProducts(){let list=products.filter(p=>(activeCategory==="All"||p.category===activeCategory)&&(`${p.name} ${p.description} ${p.category}`).toLowerCase().includes(document.getElementById("searchInput").value.toLowerCase()));const sort=document.getElementById("sortSelect").value;if(sort==="low")list.sort((a,b)=>a.durations[0].price-b.durations[0].price);if(sort==="high")list.sort((a,b)=>b.durations[0].price-a.durations[0].price);document.getElementById("productGrid").innerHTML=list.length?list.map(p=>`<article class="card"><div class="product-img">${productImage(p)}</div><div class="card-body"><span class="tag">${esc(p.category)}</span><h3>${esc(p.name)}</h3><p>${esc(p.description)}</p><label>Subscription duration</label><select id="duration-${p.id}">${p.durations.map((d,i)=>`<option value="${i}">${esc(d.label)} — ${money(d.price)}</option>`).join("")}</select><div class="price">From ${money(Math.min(...p.durations.map(d=>d.price)))}</div><div class="card-actions"><button class="btn secondary smallbtn" onclick="details(${p.id})">View Details</button><button class="btn smallbtn" onclick="addCart(${p.id})">Add to Cart</button></div></div></article>`).join(""):`<div class="empty">No subscriptions found.</div>`}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function details(id){const p=products.find(x=>x.id===id);alert(p.name+"\n\n"+p.description+"\n\nAvailable durations:\n"+p.durations.map(d=>d.label+": "+money(d.price)).join("\n"))}
+function addCart(id){const p=products.find(x=>x.id===id),d=p.durations[Number(document.getElementById("duration-"+id).value)];const key=id+"_"+d.label;const existing=cart.find(x=>x.key===key);if(existing)existing.qty++;else cart.push({key,id,name:p.name,category:p.category,duration:d.label,price:d.price,qty:1});save();renderCart();toast("Added to your cart")}
+function changeQty(key,delta){const item=cart.find(x=>x.key===key);if(!item)return;item.qty+=delta;if(item.qty<1)cart=cart.filter(x=>x.key!==key);save();renderCart()}
+function removeCart(key){cart=cart.filter(x=>x.key!==key);save();renderCart()}
+function renderCart(){document.getElementById("cartCount").textContent=cart.reduce((s,x)=>s+x.qty,0);document.getElementById("cartItems").innerHTML=cart.length?cart.map(x=>`<div class="cart-row"><div><b>${esc(x.name)}</b><div class="muted small">${esc(x.duration)} · ${money(x.price)} each</div></div><div class="qty"><button onclick="changeQty('${x.key}',-1)">−</button><b>${x.qty}</b><button onclick="changeQty('${x.key}',1)">+</button></div><div><b>${money(x.price*x.qty)}</b><br><button class="admin-link" onclick="removeCart('${x.key}')">Remove</button></div></div>`).join(""):`<div class="empty">Your cart is empty. Browse subscriptions to add products.</div>`;document.getElementById("subtotal").textContent=money(total());document.getElementById("cartTotal").textContent=money(total());document.getElementById("paymentAmount").textContent=money(total());document.getElementById("checkoutSummary").innerHTML=cart.length?cart.map(x=>`<p>${esc(x.name)} (${esc(x.duration)}) × ${x.qty}<b style="float:right">${money(x.price*x.qty)}</b></p>`).join("")+`<hr><b>Total: ${money(total())}</b>`:"Your cart is empty."}
+function goCheckout(){if(!cart.length){toast("Please add a subscription first");return}scrollToId("checkout")}
+function createOrder(e){e.preventDefault();if(!cart.length){toast("Your cart is empty");return}const id="MPS"+Date.now().toString().slice(-9);const order={id,name:document.getElementById("custName").value.trim(),email:document.getElementById("custEmail").value.trim(),phone:document.getElementById("custPhone").value.trim(),notes:document.getElementById("custNotes").value.trim(),items:cart.map(x=>({...x})),total:total(),method:"",status:"Pending Payment",created:new Date().toISOString(),receiptName:"",delivery:""};orders.unshift(order);currentOrderId=id;save();document.getElementById("paymentMessage").innerHTML=`<div class="notice" style="margin-top:15px">Order created: <b>${id}</b>. Complete payment and submit your receipt below.</div>`;renderCart();document.getElementById("trackId").value=id;document.getElementById("trackEmail").value=order.email;scrollToId("payment")}
+function setPayment(m){paymentMethod=m;document.getElementById("qrChoice").classList.toggle("active",m==="QR");document.getElementById("bankChoice").classList.toggle("active",m==="Bank");document.getElementById("qrPanel").classList.toggle("hidden",m!=="QR");document.getElementById("bankPanel").classList.toggle("hidden",m!=="Bank")}
+function refreshPaymentSettings(){const img=document.getElementById("customerQR");if(settings.qr){img.src=settings.qr;img.classList.remove("hidden");document.getElementById("noQR").classList.add("hidden")}else{img.classList.add("hidden");document.getElementById("noQR").classList.remove("hidden")}document.getElementById("payBank").textContent=settings.bank||"Not configured";document.getElementById("payHolder").textContent=settings.holder||"Not configured";document.getElementById("payAccount").textContent=settings.account||"Not configured";document.getElementById("whatsappLink").href=settings.whatsapp?"https://wa.me/"+settings.whatsapp.replace(/\D/g,""):"#contact"}
+function copyAccount(){if(!settings.account){toast("Bank account has not been configured");return}navigator.clipboard.writeText(settings.account).then(()=>toast("Account number copied")).catch(()=>toast("Copy is unavailable in this browser"))}
+function previewReceipt(e){const f=e.target.files[0],box=document.getElementById("receiptPreview");box.innerHTML="";if(!f)return;if(!["image/jpeg","image/png","application/pdf"].includes(f.type)){e.target.value="";toast("Please upload JPG, PNG or PDF");return}if(f.size>5*1024*1024){e.target.value="";toast("File must be 5MB or smaller");return}box.textContent="Selected: "+f.name+" ("+(f.size/1024).toFixed(0)+" KB)";if(f.type.startsWith("image/")){const img=document.createElement("img");img.className="receipt-preview";img.src=URL.createObjectURL(f);box.appendChild(img)}}
+function submitReceipt(){const f=document.getElementById("receiptFile").files[0];if(!currentOrderId){toast("Create an order at checkout first");return}if(!f){toast("Please select a receipt file");return}if(!["image/jpeg","image/png","application/pdf"].includes(f.type)||f.size>5*1024*1024){toast("Invalid file. JPG, PNG or PDF up to 5MB only.");return}const o=orders.find(x=>x.id===currentOrderId);if(!o){toast("Order not found");return}o.method=paymentMethod;o.status="Pending Verification";o.receiptName=f.name;o.receiptType=f.type;o.receiptSize=f.size;o.receiptData=null;save();document.getElementById("paymentMessage").innerHTML=`<div class="notice" style="margin-top:15px;text-align:center"><b style="color:var(--green)">PAYMENT SUBMITTED SUCCESSFULLY</b><br>Your payment is awaiting verification by our administrator.<br><br>Order ID: <b>${o.id}</b><br><span class="small">Demo note: the receipt file itself is not uploaded to a server or stored. In production, upload it securely to your backend.</span></div>`;document.getElementById("receiptFile").value="";document.getElementById("receiptPreview").innerHTML="";toast("Receipt details submitted for admin review")}
+function trackOrder(){const id=document.getElementById("trackId").value.trim(),email=document.getElementById("trackEmail").value.trim().toLowerCase(),o=orders.find(x=>x.id.toLowerCase()===id.toLowerCase()&&x.email.toLowerCase()===email);const box=document.getElementById("trackingResult");if(!o){box.innerHTML='<p class="muted">No matching order found. Check your order ID and email.</p>';return}box.innerHTML=`<div class="order-card"><b>Order ${esc(o.id)}</b><span class="status ${statusClass(o.status)}" style="float:right">${esc(o.status)}</span><p class="small muted">${new Date(o.created).toLocaleString()}</p><p>${o.items.map(x=>esc(x.name)+" — "+esc(x.duration)+" × "+x.qty).join("<br>")}</p><b>Total: ${money(o.total)}</b>${o.delivery?`<p class="small">Delivery information: ${esc(o.delivery)}</p>`:""}</div>`}
+function statusClass(s){return s==="Completed"||s==="Payment Approved"?"approved":s==="Rejected"?"rejected":s==="Processing"?"processing":""}
+function enlargeQR(){if(!settings.qr)return;document.getElementById("largeQR").src=settings.qr;document.getElementById("qrModal").classList.remove("hidden")}
+function closeModal(id){document.getElementById(id).classList.add("hidden")}
+function openLogin(){document.getElementById("loginModal").classList.remove("hidden")}
+function adminLogin(){if(document.getElementById("adminUser").value==="admin"&&document.getElementById("adminPass").value==="Admin@123"){adminAuthed=true;closeModal("loginModal");document.getElementById("storefront").classList.add("hidden");document.querySelector(".footer").classList.add("hidden");document.getElementById("adminArea").classList.remove("hidden");adminTab("overview")}else toast("Incorrect demo login")}
+function adminLogout(){adminAuthed=false;showStore()}
+function showStore(){document.getElementById("adminArea").classList.add("hidden");document.getElementById("storefront").classList.remove("hidden");document.querySelector(".footer").classList.remove("hidden")}
+function adminTab(tab){if(!adminAuthed)return;const el=document.getElementById("adminContent");if(tab==="overview"){el.innerHTML=`<div class="stats"><div class="stat">Total sales<strong>${money(orders.filter(o=>["Payment Approved","Processing","Completed"].includes(o.status)).reduce((s,o)=>s+o.total,0))}</strong></div><div class="stat">Total orders<strong>${orders.length}</strong></div><div class="stat">Total customers<strong>${new Set(orders.map(o=>o.email)).size}</strong></div><div class="stat">Pending payments<strong>${orders.filter(o=>o.status==="Pending Verification"||o.status==="Pending Payment").length}</strong></div></div><div class="panel"><h3>Recent Orders</h3>${orders.length?orders.slice(0,8).map(orderSummary).join(""):'<div class="empty">No orders yet.</div>'}</div>`}
+if(tab==="products"){el.innerHTML=`<div class="panel"><h3>Add / Edit Product</h3><input type="hidden" id="editProductId"><div class="two-col"><div><label>Product name</label><input id="pName" placeholder="Product name"></div><div><label>Category</label><select id="pCategory">${CATEGORIES.slice(1).map(x=>`<option>${x[0]}</option>`).join("")}</select></div></div><label>Description</label><textarea id="pDesc" rows="2"></textarea><label>Product image (optional)</label><input type="file" id="pImage" accept="image/*"><div class="two-col"><div><label>1 month price (RM)</label><input id="p1" type="number" min="0" step=".01"></div><div><label>3 months price (RM)</label><input id="p3" type="number" min="0" step=".01"></div></div><label>12 months price (RM)</label><input id="p12" type="number" min="0" step=".01"><button class="btn" onclick="saveProduct()">Save Product</button> <button class="btn secondary" onclick="clearProductForm()">Clear</button></div><div class="panel" style="margin-top:15px"><h3>Product List</h3><div class="table-wrap"><table><thead><tr><th>Product</th><th>Category</th><th>Prices</th><th>Actions</th></tr></thead><tbody>${products.map(p=>`<tr><td>${esc(p.name)}</td><td>${esc(p.category)}</td><td>${p.durations.map(d=>esc(d.label)+": "+money(d.price)).join("<br>")}</td><td><button class="btn secondary smallbtn" onclick="editProduct(${p.id})">Edit</button> <button class="btn danger smallbtn" onclick="deleteProduct(${p.id})">Delete</button></td></tr>`).join("")}</tbody></table></div></div>`}
+if(tab==="orders"){el.innerHTML=`<div class="panel"><h3>Orders & Payment Verification</h3><p class="muted small">Customer receipts are stored privately in Supabase Storage.</p><div class="table-wrap"><table><thead><tr><th>Order / Customer</th><th>Items</th><th>Amount / Method</th><th>Receipt metadata</th><th>Status</th><th>Actions</th></tr></thead><tbody>${orders.map(o=>`<tr><td><b>${esc(o.id)}</b><br>${esc(o.name)}<br>${esc(o.email)}<br>${esc(o.phone)}</td><td>${o.items.map(x=>esc(x.name)+" ("+esc(x.duration)+") × "+x.qty).join("<br>")}</td><td>${money(o.total)}<br>${esc(o.method||"Not selected")}</td><td>${esc(o.receiptName||"Not submitted")}<br>${o.receiptSize?Math.round(o.receiptSize/1024)+" KB":""}</td><td><select onchange="updateStatus('${o.id}',this.value)">${["Pending Payment","Pending Verification","Payment Approved","Processing","Completed","Rejected"].map(s=>`<option ${o.status===s?"selected":""}>${s}</option>`).join("")}</select></td><td><input placeholder="Delivery info" value="${esc(o.delivery||"")}" onchange="updateDelivery('${o.id}',this.value)"><button class="btn success smallbtn" onclick="updateStatus('${o.id}','Payment Approved')">Approve</button> <button class="btn danger smallbtn" onclick="updateStatus('${o.id}','Rejected')">Reject</button></td></tr>`).join("")}</tbody></table></div></div>`}
+if(tab==="settings"){el.innerHTML=`<div class="panel"><h3>Payment Settings</h3><p class="muted small">These settings are saved in this browser only. Do not use localStorage for real merchant secrets.</p><label>Bank name</label><input id="sBank" value="${esc(settings.bank)}" placeholder="e.g. Maybank"><label>Account holder</label><input id="sHolder" value="${esc(settings.holder)}" placeholder="Registered account holder"><label>Account number</label><input id="sAccount" value="${esc(settings.account)}" placeholder="Bank account number"><label>DuitNow QR image</label><input type="file" id="sQR" accept="image/*"><div>${settings.qr?'<img src="'+settings.qr+'" style="width:130px;background:white;padding:6px;border-radius:8px;margin:10px 0">':""}</div><label>WhatsApp support number (country code, digits only)</label><input id="sWhatsapp" value="${esc(settings.whatsapp)}" placeholder="60123456789"><button class="btn" onclick="saveSettings()">Save Payment Settings</button></div>`}
+if(tab==="customers"){const map={};orders.forEach(o=>{map[o.email]=o});el.innerHTML=`<div class="panel"><h3>Customers</h3><div class="table-wrap"><table><thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Orders</th></tr></thead><tbody>${Object.values(map).map(o=>`<tr><td>${esc(o.name)}</td><td>${esc(o.email)}</td><td>${esc(o.phone)}</td><td>${orders.filter(x=>x.email===o.email).length}</td></tr>`).join("")}</tbody></table></div></div>`}}
+function orderSummary(o){return `<div class="order-card"><b>${esc(o.id)}</b> · ${esc(o.name)} <span class="status ${statusClass(o.status)}" style="float:right">${esc(o.status)}</span><p class="small muted">${esc(o.email)} · ${money(o.total)}</p></div>`}
+function updateStatus(id,s){const o=orders.find(x=>x.id===id);if(o){o.status=s;save();adminTab("orders");toast("Order status updated")}}
+function updateDelivery(id,v){const o=orders.find(x=>x.id===id);if(o){o.delivery=v;save()}}
+function saveProduct(){const id=Number(document.getElementById("editProductId").value)||Date.now(),name=document.getElementById("pName").value.trim(),category=document.getElementById("pCategory").value,description=document.getElementById("pDesc").value.trim(),p1=Number(document.getElementById("p1").value),p3=Number(document.getElementById("p3").value),p12=Number(document.getElementById("p12").value);if(!name||![p1,p3,p12].every(x=>Number.isFinite(x)&&x>=0)){toast("Enter a product name and valid prices");return}const old=products.find(p=>p.id===id);const obj={id,name,category,description,icon:old?.icon||"✨",image:old?.image||"",durations:[{label:"1 Month",price:p1},{label:"3 Months",price:p3},{label:"12 Months",price:p12}]};const file=document.getElementById("pImage").files[0];const commit=image=>{obj.image=image||obj.image;if(old)products=products.map(p=>p.id===id?obj:p);else products.push(obj);save();renderProducts();adminTab("products");toast("Product saved")};if(file){if(file.size>800000){toast("For this local demo, product images must be under 800KB");return}const r=new FileReader();r.onload=()=>commit(r.result);r.readAsDataURL(file)}else commit(obj.image)}
+function editProduct(id){const p=products.find(x=>x.id===id);document.getElementById("editProductId").value=p.id;document.getElementById("pName").value=p.name;document.getElementById("pCategory").value=p.category;document.getElementById("pDesc").value=p.description;document.getElementById("p1").value=p.durations[0]?.price||0;document.getElementById("p3").value=p.durations[1]?.price||0;document.getElementById("p12").value=p.durations[2]?.price||0;window.scrollTo({top:0,behavior:"smooth"})}
+function clearProductForm(){["editProductId","pName","pDesc","p1","p3","p12","pImage"].forEach(id=>document.getElementById(id).value="")}
+function deleteProduct(id){if(!confirm("Delete this product?"))return;products=products.filter(p=>p.id!==id);save();renderProducts();adminTab("products")}
+function saveSettings(){settings.bank=document.getElementById("sBank").value.trim();settings.holder=document.getElementById("sHolder").value.trim();settings.account=document.getElementById("sAccount").value.trim();settings.whatsapp=document.getElementById("sWhatsapp").value.trim();const f=document.getElementById("sQR").files[0];const commit=()=>{save();refreshPaymentSettings();adminTab("settings");toast("Payment settings saved")};if(f){if(!f.type.startsWith("image/")||f.size>800000){toast("QR image must be an image under 800KB");return}const r=new FileReader();r.onload=()=>{settings.qr=r.result;commit()};r.readAsDataURL(f)}else commit()}
+function showPolicy(t){document.getElementById("policyTitle").textContent=t;document.getElementById("policyModal").classList.remove("hidden")}
+document.getElementById("year").textContent=new Date().getFullYear();
+renderCategories();renderProducts();renderCart();refreshPaymentSettings();setPayment("QR");
+</script>
+
+<script>
+/* SUPABASE CLOUD INTEGRATION */
+const SUPABASE_URL = "https://sawuvkicfshmchablnli.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_kH5o6Ie75ynft_Z3bOe8kQ_Bv6bi6zg";
+const cloud = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+let cloudUser = null;
+
+function cloudMessage(message){ toast(message); }
+async function cloudInit(){
+  try{
+    const {data:{session}} = await cloud.auth.getSession();
+    cloudUser = session?.user || null;
+    await loadCloudStore();
+    if(cloudUser) await fillCustomerDetails();
+    cloud.auth.onAuthStateChange(async (_event, session)=>{
+      cloudUser = session?.user || null;
+      if(cloudUser) await fillCustomerDetails();
+      updateLoginButton();
+    });
+    updateLoginButton();
+  }catch(err){ console.error(err); toast("Could not connect to the cloud database. Check your Supabase settings."); }
+}
+function updateLoginButton(){
+  const b=document.querySelector(".nav-actions button[onclick='openLogin()']");
+  if(b) b.textContent=cloudUser ? "My Account" : "Login";
+}
+async function fillCustomerDetails(){
+  if(!cloudUser) return;
+  const {data}=await cloud.from("profiles").select("full_name,phone").eq("id",cloudUser.id).maybeSingle();
+  const n=document.getElementById("custName"), e=document.getElementById("custEmail"), p=document.getElementById("custPhone");
+  if(n && data?.full_name) n.value=data.full_name;
+  if(e) e.value=cloudUser.email||"";
+  if(p && data?.phone) p.value=data.phone;
+}
+async function loadCloudStore(){
+  const {data:prod,error:pe}=await cloud
+    .from("products")
+    .select("*")
+    .order("id");
+
+  if(pe) throw pe;
+
+  if(prod && prod.length){
+    products=prod.map(p=>{
+      let durations=p.durations;
+
+      if(typeof durations==="string"){
+        try{
+          durations=JSON.parse(durations);
+        }catch(e){
+          durations=[];
+        }
+      }
+
+      if(!Array.isArray(durations)){
+        durations=[];
+      }
+durations=durations.map(d=>({
+  label:typeof d==="string" ? d : (d.label||d.duration||"Subscription"),
+  price:Number(typeof d==="string" ? p.price : (d.price??d.amount??p.price??0))
+}));
+      return {
+        ...p,
+        id:p.id,
+        image:p.image_url||"",
+        durations
+      };
+    });
+  }else{
+    for(const p of DEFAULT_PRODUCTS){
+      const {error}=await cloud.from("products").insert({
+        name:p.name,
+        category:p.category,
+        description:p.description,
+        icon:p.icon,
+        durations:p.durations,
+        active:true
+      });
+
+      if(error) console.warn("Product seed:",error.message);
+    }
+
+    const {data:again,error:ae}=await cloud
+      .from("products")
+      .select("*")
+      .order("id");
+
+    if(ae) throw ae;
+
+    products=(again||[]).map(p=>({
+      ...p,
+      image:p.image_url||"",
+      durations:Array.isArray(p.durations)?p.durations:[]
+    }));
+  }
+
+  const {data:pay,error:se}=await cloud
+    .from("payment_settings")
+    .select("*")
+    .eq("id",true)
+    .maybeSingle();
+
+  if(!se && pay){
+    settings={
+      bank:pay.bank_name||"",
+      holder:pay.account_holder||"",
+      account:pay.account_number||"",
+      qr:pay.qr_image_url||"",
+      whatsapp:pay.whatsapp_number||""
+    };
+  }
+
+  renderProducts();
+  refreshPaymentSettings();
+}
+async function adminLogin(){
+  const email=document.getElementById("adminUser").value.trim();
+  const password=document.getElementById("adminPass").value;
+  if(!email||!password){toast("Enter your email and password");return}
+  const {data,error}=await cloud.auth.signInWithPassword({email,password});
+  if(error){toast(error.message);return}
+  cloudUser=data.user;
+  const {data:profile,error:profileError}=await cloud.from("profiles").select("role").eq("id",cloudUser.id).maybeSingle();
+  if(profileError || profile?.role!=="admin"){
+    await cloud.auth.signOut(); cloudUser=null;
+    toast("This account is not an administrator."); return;
+  }
+  adminAuthed=true;
+  startRealtimeNotifications();
+  closeModal("loginModal");
+  document.getElementById("storefront").classList.add("hidden");
+  document.querySelector(".footer").classList.add("hidden");
+  document.getElementById("adminArea").classList.remove("hidden");
+  await refreshAdminData();
+  adminTab("overview");
+}
+async function registerCustomer(){
+  const email=document.getElementById("adminUser").value.trim();
+  const password=document.getElementById("adminPass").value;
+  if(!email||password.length<6){toast("Enter an email and a password of at least 6 characters");return}
+  const {error}=await cloud.auth.signUp({email,password});
+  if(error){toast(error.message);return}
+  toast("Account created. Check your email if confirmation is required, then sign in.");
+}
+async function adminLogout(){
+  await cloud.auth.signOut(); cloudUser=null; adminAuthed=false; showStore(); updateLoginButton();
+}
+function showStore(){
+  document.getElementById("adminArea").classList.add("hidden");
+  document.getElementById("storefront").classList.remove("hidden");
+  document.querySelector(".footer").classList.remove("hidden");
+}
+async function refreshAdminData(){
+  const {data:rows,error}=await cloud.from("orders").select("*").order("created_at",{ascending:false});
+  if(error){toast(error.message);return}
+  orders=(rows||[]).map(o=>({
+    id:o.order_number,dbid:o.id,name:o.customer_name,email:o.customer_email,phone:o.phone||"",
+    notes:o.notes||"",items:o.items||[],total:Number(o.total),method:o.payment_method||"",
+    status:o.status,created:o.created_at,receiptName:"",receiptPath:"",
+    delivery:o.delivery||""
+  }));
+}
+async function createOrder(e){
+  e.preventDefault();
+  if(!cloudUser){toast("Please sign in or create a customer account before checkout");openLogin();return}
+  if(!cart.length){toast("Your cart is empty");return}
+  const orderNo="MPS"+Date.now().toString().slice(-9);
+  const customerName=document.getElementById("custName").value.trim();
+  const customerEmail=cloudUser.email||document.getElementById("custEmail").value.trim();
+  const phone=document.getElementById("custPhone").value.trim();
+  const notes=document.getElementById("custNotes").value.trim();
+  const payload={order_number:orderNo,customer_id:cloudUser.id,customer_name:customerName,customer_email:customerEmail,phone,notes,items:cart.map(x=>({...x})),total:total(),status:"Pending Payment"};
+  const {data,error}=await cloud.from("orders").insert(payload).select().single();
+  if(error){toast(error.message);return}
+  currentOrderId=orderNo;
+  orders.unshift({id:orderNo,dbid:data.id,name:customerName,email:customerEmail,phone,items:payload.items,total:payload.total,status:payload.status,created:data.created_at});
+  cart=[]; localStorage.setItem(KEY.cart,JSON.stringify(cart)); renderCart();
+  document.getElementById("paymentMessage").innerHTML=`<div class="notice" style="margin-top:15px">Order created: <b>${esc(orderNo)}</b>. Complete payment and submit your receipt below.</div>`;
+  document.getElementById("trackId").value=orderNo;document.getElementById("trackEmail").value=customerEmail;
+  scrollToId("payment");
+}
+async function submitReceipt(){
+  if(!cloudUser){toast("Please sign in first");openLogin();return}
+  if(!currentOrderId){toast("Create an order at checkout first");return}
+  const f=document.getElementById("receiptFile").files[0];
+  if(!f){toast("Please select a receipt file");return}
+  if(!["image/jpeg","image/png","application/pdf"].includes(f.type)||f.size>5*1024*1024){toast("Invalid file. JPG, PNG or PDF up to 5MB only.");return}
+  const order=orders.find(o=>o.id===currentOrderId);
+  if(!order){toast("Order not found");return}
+  const safeName=f.name.replace(/[^a-zA-Z0-9._-]/g,"_");
+  const path=`${cloudUser.id}/${currentOrderId}/${Date.now()}_${safeName}`;
+  const {error:uploadError}=await cloud.storage.from("payment-receipt").upload(path,f,{upsert:false});
+  if(uploadError){toast(uploadError.message);return}
+  const {error:paymentError}=await cloud.from("payments").insert({
+    order_id:order.dbid,customer_id:cloudUser.id,amount:order.total,
+    payment_method:paymentMethod,receipt_path:path,status:"Pending Verification"
+  });
+  if(paymentError){toast("Receipt uploaded, but payment record failed: "+paymentError.message);return}
+  order.status="Pending Verification";
+  document.getElementById("paymentMessage").innerHTML=`<div class="notice" style="margin-top:15px;text-align:center"><b style="color:var(--green)">PAYMENT RECEIPT SUBMITTED</b><br>Your payment is awaiting administrator verification.<br>Order ID: <b>${esc(currentOrderId)}</b></div>`;
+  document.getElementById("receiptFile").value="";document.getElementById("receiptPreview").innerHTML="";
+  toast("Receipt uploaded securely");
+}
+async function trackOrder(){
+  const id=document.getElementById("trackId").value.trim();
+  const email=document.getElementById("trackEmail").value.trim().toLowerCase();
+  const box=document.getElementById("trackingResult");
+  if(!cloudUser){box.innerHTML='<p class="muted">Please sign in to track your orders.</p>';openLogin();return}
+  const {data:o,error}=await cloud.from("orders").select("*").eq("order_number",id).eq("customer_email",email).maybeSingle();
+  if(error||!o){box.innerHTML='<p class="muted">No matching order found. Check your order ID and sign-in account.</p>';return}
+  box.innerHTML=`<div class="order-card"><b>Order ${esc(o.order_number)}</b><span class="status ${statusClass(o.status)}" style="float:right">${esc(o.status)}</span><p class="small muted">${new Date(o.created_at).toLocaleString()}</p><p>${(o.items||[]).map(x=>esc(x.name)+" — "+esc(x.duration)+" × "+x.qty).join("<br>")}</p><b>Total: ${money(o.total)}</b></div>`;
+}
+async function adminTab(tab){
+  if(!adminAuthed)return;
+  if(tab==="overview"||tab==="orders"||tab==="customers") await refreshAdminData();
+  const el=document.getElementById("adminContent");
+  if(tab==="overview"){
+    const {data:notes}=await cloud.from("notifications").select("*").order("created_at",{ascending:false}).limit(10);
+    el.innerHTML=`<div class="stats"><div class="stat">Total sales<strong>${money(orders.filter(o=>["Payment Approved","Processing","Completed"].includes(o.status)).reduce((a,o)=>a+o.total,0))}</strong></div><div class="stat">Total orders<strong>${orders.length}</strong></div><div class="stat">Total customers<strong>${new Set(orders.map(o=>o.email)).size}</strong></div><div class="stat">Pending payments<strong>${orders.filter(o=>["Pending Verification","Pending Payment"].includes(o.status)).length}</strong></div></div><div class="panel"><h3>Recent Orders</h3>${orders.length?orders.slice(0,8).map(orderSummary).join(""):'<div class="empty">No orders yet.</div>'}</div><div class="panel"><h3>Notifications</h3>${(notes||[]).map(n=>`<div class="order-card"><b>${esc(n.title)}</b><p>${esc(n.message||"")}</p><span class="small muted">${new Date(n.created_at).toLocaleString()}</span></div>`).join("")||"No notifications yet."}</div>`;
+  }
+  if(tab==="products"){
+    const {data:ps,error}=await cloud.from("products").select("*").order("id");
+    if(error){toast(error.message);return}
+    products=(ps||[]).map(p=>({...p,image:p.image_url||"",durations:p.durations||[]}));
+    el.innerHTML=`<div class="panel"><h3>Add / Edit Product</h3><input type="hidden" id="editProductId"><div class="two-col"><div><label>Product name</label><input id="pName"></div><div><label>Category</label><select id="pCategory">${CATEGORIES.slice(1).map(x=>`<option>${x[0]}</option>`).join("")}</select></div></div><label>Description</label><textarea id="pDesc" rows="2"></textarea><div class="two-col"><div><label>1 month price (RM)</label><input id="p1" type="number" min="0" step=".01"></div><div><label>3 months price (RM)</label><input id="p3" type="number" min="0" step=".01"></div></div><label>12 months price (RM)</label><input id="p12" type="number" min="0" step=".01"><button class="btn" onclick="saveProduct()">Save Product</button></div><div class="panel" style="margin-top:15px"><h3>Product List</h3><div class="table-wrap"><table><thead><tr><th>Product</th><th>Category</th><th>Prices</th><th>Actions</th></tr></thead><tbody>${products.map(p=>`<tr><td>${esc(p.name)}</td><td>${esc(p.category)}</td><td>${(p.durations||[]).map(d=>esc(d.label)+": "+money(d.price)).join("<br>")}</td><td><button class="btn secondary smallbtn" onclick="editProduct(${p.id})">Edit</button> <button class="btn danger smallbtn" onclick="deleteProduct(${p.id})">Delete</button></td></tr>`).join("")}</tbody></table></div></div>`;
+  }
+  if(tab==="orders"){
+    const {data:payments}=await cloud.from("payments").select("*").order("created_at",{ascending:false});
+    el.innerHTML=`<div class="panel"><h3>Orders & Payment Verification</h3><div class="table-wrap"><table><thead><tr><th>Order / Customer</th><th>Items</th><th>Amount / Method</th><th>Receipt</th><th>Status</th><th>Actions</th></tr></thead><tbody>${orders.map(o=>{const pay=(payments||[]).find(p=>p.order_id===o.dbid);return `<tr><td><b>${esc(o.id)}</b><br>${esc(o.name)}<br>${esc(o.email)}<br>${esc(o.phone)}</td><td>${(o.items||[]).map(x=>esc(x.name)+" ("+esc(x.duration)+") × "+x.qty).join("<br>")}</td><td>${money(o.total)}<br>${esc(o.method||"")}</td><td>${pay?.receipt_path?`<button class="btn secondary smallbtn" onclick="viewReceipt('${esc(pay.receipt_path)}')">View receipt</button>`:"Not submitted"}</td><td><select onchange="updateStatus('${esc(o.dbid)}',this.value)">${["Pending Payment","Pending Verification","Payment Approved","Processing","Completed","Rejected"].map(st=>`<option ${o.status===st?"selected":""}>${st}</option>`).join("")}</select></td><td><button class="btn success smallbtn" onclick="updateStatus('${esc(o.dbid)}','Payment Approved')">Approve</button> <button class="btn danger smallbtn" onclick="updateStatus('${esc(o.dbid)}','Rejected')">Reject</button></td></tr>`}).join("")}</tbody></table></div></div>`;
+  }
+  if(tab==="settings"){
+    el.innerHTML=`<div class="panel"><h3>Payment Settings</h3><label>Bank name</label><input id="sBank" value="${esc(settings.bank)}"><label>Account holder</label><input id="sHolder" value="${esc(settings.holder)}"><label>Account number</label><input id="sAccount" value="${esc(settings.account)}"><label>DuitNow QR image</label><input type="file" id="sQR" accept="image/*">${settings.qr?`<img src="${esc(settings.qr)}" style="width:130px;background:white;padding:6px;border-radius:8px;margin:10px 0">`:""}<label>WhatsApp support number</label><input id="sWhatsapp" value="${esc(settings.whatsapp)}"><button class="btn" onclick="saveSettings()">Save Payment Settings</button></div>`;
+  }
+  if(tab==="customers"){
+    const {data:profiles,error}=await cloud.from("profiles").select("id,full_name,phone,role,created_at");
+    if(error){toast(error.message);return}
+    el.innerHTML=`<div class="panel"><h3>Registered Customers</h3><div class="table-wrap"><table><thead><tr><th>Name</th><th>Phone</th><th>Role</th><th>Joined</th></tr></thead><tbody>${(profiles||[]).filter(p=>p.role==="customer").map(p=>`<tr><td>${esc(p.full_name||"")}</td><td>${esc(p.phone||"")}</td><td>${esc(p.role)}</td><td>${new Date(p.created_at).toLocaleDateString()}</td></tr>`).join("")}</tbody></table></div></div>`;
+  }
+}
+async function updateStatus(id,status){
+  const {error}=await cloud.from("orders").update({status}).eq("id",id);
+  if(error){toast(error.message);return}
+  await adminTab("orders");toast("Order status updated");
+}
+async function saveProduct(){
+  const id=document.getElementById("editProductId").value;
+  const name=document.getElementById("pName").value.trim();
+  const category=document.getElementById("pCategory").value;
+  const description=document.getElementById("pDesc").value.trim();
+  const prices=[Number(document.getElementById("p1").value),Number(document.getElementById("p3").value),Number(document.getElementById("p12").value)];
+  if(!name||!prices.every(v=>Number.isFinite(v)&&v>=0)){toast("Enter product name and valid prices");return}
+  const payload={name,category,description,durations:[{label:"1 Month",price:prices[0]},{label:"3 Months",price:prices[1]},{label:"12 Months",price:prices[2]}],active:true};
+  const query=id?cloud.from("products").update(payload).eq("id",id):cloud.from("products").insert(payload);
+  const {error}=await query;
+  if(error){toast(error.message);return}
+  await loadCloudStore();await adminTab("products");toast("Product saved to cloud");
+}
+async function editProduct(id){
+  const p=products.find(x=>String(x.id)===String(id));if(!p)return;
+  document.getElementById("editProductId").value=p.id;document.getElementById("pName").value=p.name;
+  document.getElementById("pCategory").value=p.category;document.getElementById("pDesc").value=p.description;
+  document.getElementById("p1").value=p.durations[0]?.price||0;document.getElementById("p3").value=p.durations[1]?.price||0;document.getElementById("p12").value=p.durations[2]?.price||0;
+}
+async function deleteProduct(id){
+  if(!confirm("Delete this product?"))return;
+  const {error}=await cloud.from("products").delete().eq("id",id);
+  if(error){toast(error.message);return}
+  await loadCloudStore();await adminTab("products");toast("Product deleted");
+}
+async function saveSettings(){
+  const bank_name=document.getElementById("sBank").value.trim();
+  const account_holder=document.getElementById("sHolder").value.trim();
+  const account_number=document.getElementById("sAccount").value.trim();
+  const whatsapp_number=document.getElementById("sWhatsapp").value.trim();
+  let qr_image_url=settings.qr;
+  const file=document.getElementById("sQR").files[0];
+  if(file){
+    if(!file.type.startsWith("image/")||file.size>5*1024*1024){toast("QR image must be an image under 5MB");return}
+    const path=`merchant/${Date.now()}_${file.name.replace(/[^a-zA-Z0-9._-]/g,"_")}`;
+    const {error}=await cloud.storage.from("payment-qr").upload(path,file,{upsert:true});
+    if(error){toast(error.message);return}
+    qr_image_url=cloud.storage.from("payment-qr").getPublicUrl(path).data.publicUrl;
+  }
+  const {error}=await cloud.from("payment_settings").update({bank_name,account_holder,account_number,whatsapp_number,qr_image_url,updated_at:new Date().toISOString()}).eq("id",true);
+  if(error){toast(error.message);return}
+  settings={bank:bank_name,holder:account_holder,account:account_number,whatsapp:whatsapp_number,qr:qr_image_url};
+  refreshPaymentSettings();adminTab("settings");toast("Payment settings saved to cloud");
+}
+async function viewReceipt(path){
+  const {data,error}=await cloud.storage.from("payment-receipt").createSignedUrl(path,300);
+  if(error){toast(error.message);return}
+  window.open(data.signedUrl,"_blank","noopener");
+}
+async function openLogin(){
+  if(cloudUser){const {data}=await cloud.from("profiles").select("role").eq("id",cloudUser.id).maybeSingle();if(data?.role==="admin"){adminAuthed=true;document.getElementById("storefront").classList.add("hidden");document.querySelector(".footer").classList.add("hidden");document.getElementById("adminArea").classList.remove("hidden");await adminTab("overview");return}toast("You are signed in as a customer.");return}
+  document.getElementById("loginModal").classList.remove("hidden");
+}
+document.getElementById("checkoutForm").addEventListener("submit",()=>{});
+let realtimeChannel;
+
+function startRealtimeNotifications(){
+  if(!cloudUser || realtimeChannel) return;
+
+  realtimeChannel = cloud
+    .channel("admin-live-notifications")
+    .on("postgres_changes", {
+      event: "INSERT",
+      schema: "public",
+      table: "orders"
+    }, async payload => {
+      if(!adminAuthed) return;
+
+      toast("🔔 NEW ORDER RECEIVED!");
+
+      await refreshAdminData();
+      await adminTab("overview");
+    })
+    .on("postgres_changes", {
+      event: "INSERT",
+      schema: "public",
+      table: "payments"
+    }, async payload => {
+      if(!adminAuthed) return;
+
+      toast("💰 NEW PAYMENT RECEIPT SUBMITTED!");
+
+      await refreshAdminData();
+      await adminTab("overview");
+    })
+    .subscribe();
+}
+cloudInit();
+</script>
+
+</body>
+</html>
